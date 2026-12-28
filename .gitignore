@@ -1,0 +1,25 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Environment and secret files
+.env
+
+# Testing and development cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
